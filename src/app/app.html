@@ -1,0 +1,25 @@
+<div class="container mt-4">
+
+  <app-header></app-header>
+
+  <div class="row">
+
+    <div class="col-md-5">
+
+      <app-curso-form (cursoAgregado)="agregarNuevoCurso($event)">
+      </app-curso-form>
+
+    </div>
+
+    <div class="col-md-7">
+
+      <app-curso-list [cursos]="cursos">
+      </app-curso-list>
+
+    </div>
+
+  </div>
+
+
+</div>
+  <app-footer></app-footer>

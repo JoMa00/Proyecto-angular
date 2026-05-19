@@ -1,0 +1,19 @@
+.header {
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 25px;
+    background: linear-gradient(90deg, #1f3c88, #3b6ef5);
+    color: white;
+    border-radius: 10px;
+}
+
+.header h1 {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.header h2 {
+    margin-top: 0;
+    font-weight: 400;
+    opacity: 0.9;
+}
